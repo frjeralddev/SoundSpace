@@ -1,0 +1,30 @@
+
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Secrets
+.env
+.env.*
+Secrets.swift
+Secrets.xcconfig
+*.p12
+*.mobileprovision
+
+# Archives
+*.zip
+*.ipa
+*.xcarchive
+
+IconButton.txt
